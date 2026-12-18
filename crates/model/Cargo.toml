@@ -1,0 +1,10 @@
+[package]
+name = "ne-model"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+description = "In-memory model of a Nydus image: nodes, chunks, blobs and symlink resolution"
+
+[dependencies]

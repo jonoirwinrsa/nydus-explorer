@@ -1,0 +1,11 @@
+[package]
+name = "ne-analysis"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Size, deduplication and blob statistics over a Nydus image"
+
+[dependencies]
+ne-model.workspace = true

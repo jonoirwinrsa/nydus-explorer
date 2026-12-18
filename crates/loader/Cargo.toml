@@ -1,0 +1,17 @@
+[package]
+name = "ne-loader"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Loads Nydus RAFS bootstrap files into the ne-model image tree"
+
+[dependencies]
+ne-model.workspace = true
+anyhow.workspace = true
+nydus-rafs = "0.4.1"
+nydus-api = "0.4.1"
+
+[dev-dependencies]
+tempfile = "3"

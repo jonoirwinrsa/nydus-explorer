@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"
+rust-version = "1.94"
+authors = ["Jonathan Irwin"]
+
+[workspace.dependencies]
+ne-model = { path = "crates/model" }
+ne-loader = { path = "crates/loader" }
+ne-registry = { path = "crates/registry" }
+ne-treemap = { path = "crates/treemap" }
+ne-analysis = { path = "crates/analysis" }
+ne-content = { path = "crates/content" }
+anyhow = "1"

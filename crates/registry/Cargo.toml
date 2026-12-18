@@ -1,0 +1,20 @@
+[package]
+name = "ne-registry"
+description = "OCI registry client that fetches Nydus bootstrap layers and reads blob ranges"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+ne-model.workspace = true
+anyhow.workspace = true
+base64 = "0.22"
+flate2 = "1.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tar = "0.4"
+tempfile = "3"
+ureq = { version = "3.6", features = ["json"] }

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "config": {
+    "mediaType": "application/vnd.oci.image.config.v1+json",
+    "digest": "sha256:c68d097f6e7a86269cd83ce8474d355f994ebbf7a006ae6db97b78407b806885",
+    "size": 1365
+  },
+  "layers": [
+    {
+      "mediaType": "application/vnd.oci.image.layer.nydus.blob.v1",
+      "digest": "sha256:7d03e03ac2d29e05eb129603f3745c0377778551c76266776211669c6e405aac",
+      "size": 30730695,
+      "annotations": {
+        "containerd.io/snapshot/nydus-blob": "true"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:92cc525366142fb8a103e4dd6cc5ed39aed0a88f6dcc83c28d7769b725522335",
+      "size": 207895,
+      "annotations": {
+        "containerd.io/snapshot/nydus-bootstrap": "true",
+        "containerd.io/snapshot/nydus-fs-version": "6"
+      }
+    }
+  ],
+  "annotations": {
+    "containerd.io/snapshot/nydus-fs-version": "6",
+    "containerd.io/snapshot/nydus-source-digest": "sha256:94d12db896d07af18a04319f1023edd091629f558dcc29f84208a7cf5ca040ec",
+    "containerd.io/snapshot/nydus-source-reference": "docker.io/library/ubuntu:latest"
+  }
+}

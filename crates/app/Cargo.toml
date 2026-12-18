@@ -1,0 +1,27 @@
+[package]
+name = "nydus-explorer"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "macOS desktop app for exploring Nydus container images"
+readme = "../../README.md"
+
+[dependencies]
+ne-model.workspace = true
+ne-loader.workspace = true
+ne-registry.workspace = true
+ne-treemap.workspace = true
+ne-analysis.workspace = true
+ne-content.workspace = true
+anyhow.workspace = true
+eframe = "0.35.0"
+egui_extras = "0.35.0"
+rfd = "0.18.0"
+tempfile = "3"
+egui = "0.35"
+
+[dev-dependencies]
+blake3 = "1"
+egui_kittest = "0.35"
+image = { version = "0.25", default-features = false, features = ["png"] }
