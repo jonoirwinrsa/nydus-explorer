@@ -1,0 +1,4 @@
+[advisories]
+ignore = [
+    { id = "RUSTSEC-2026-0403", reason = "zstd-safe 5 comes only through nydus-utils, which uses the bulk API and stream::read::Decoder; the advisory affects stream::write::Decoder" },
+]
